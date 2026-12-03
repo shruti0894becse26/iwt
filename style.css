@@ -1,0 +1,25 @@
+
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+.external {
+    background-color: lightgreen;
+    color: darkgreen;
+    padding: 25px;
+    text-align: center;
+    margin: 20px;
+}
+.external h2 {
+    font-size: 26px;
+    text-transform: uppercase;
+}
+.external p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+footer {
+    text-align: center;
+    color: gray;
+    font-size: 14px;
+}
